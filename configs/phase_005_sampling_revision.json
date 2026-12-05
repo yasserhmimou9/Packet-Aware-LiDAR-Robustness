@@ -1,0 +1,7 @@
+{
+  "policy": "Common sampling seed across A/B/C for each take,condition,anchor",
+  "reason": "Strengthen exact zero-loss tensor equivalence and paired controls before recognition experiments",
+  "original_config_sha256": "11ec9947f9b081c8adffe029c6da6becedddd0d5be6eeb73f9e0eec7da000f31",
+  "previous_results_sha256": "d408d218e2a33d58c2f659d8f1076d556f7805491f41226b51ff4b32962d7317",
+  "no_selection_based_on_recognition_outcomes": true
+}

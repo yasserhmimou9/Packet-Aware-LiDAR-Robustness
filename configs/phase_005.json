@@ -1,0 +1,28 @@
+{
+  "seed": 4040001,
+  "mask_seed": 4040101,
+  "point_seed": 5050001,
+  "conditions": [
+    0,
+    0.1,
+    0.25
+  ],
+  "packet_model": "independent",
+  "horizon_ms": 2000,
+  "anchor_start_ms": 3000,
+  "anchor_offsets_ms": [
+    3000,
+    4000
+  ],
+  "stride_ms": 1000,
+  "points": 1024,
+  "time_steps": 32,
+  "maximum_takes": 12,
+  "selection": "Lexicographically first three training take paths per class; no outcomes",
+  "batch_size": 2,
+  "warmup_steps": 1,
+  "measured_steps": 3,
+  "primary_later": "Trust versus strong GRU-D, native 50% burst, take-equal all-anchor Macro-F1",
+  "statistical_interpretation": "Descriptive paired effects; dependence not ignored; no practical margin established",
+  "calibration": "Designated calibration only after architecture/hyperparameter selection; no calibration data in pilot"
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Unpublished v1.0.0 release package. Original first-party software is MIT;
+  approved original aggregate results and first-party scientific figures are CC BY
+  4.0. See LICENCE_SCOPE.md for exclusions. No new DOI, public URL or release date
+  assigned.
+type: software
+title: Random point deletion can overestimate robustness to burst packet loss in LiDAR-based
+  human activity recognition
+version: 1.0.0
+authors:
+- given-names: Yasser
+  family-names: Hmimou
+  orcid: https://orcid.org/0009-0002-0276-6774
+  affiliation: LPRI Laboratory, Moroccan School of Engineering Sciences (EMSI), Casablanca,
+    Morocco.
+- given-names: Soufiane
+  family-names: Ameur
+  orcid: https://orcid.org/0009-0007-5341-2534
+  affiliation: LPRI Laboratory, Moroccan School of Engineering Sciences (EMSI), Casablanca,
+    Morocco.
+- given-names: Mohamed
+  family-names: Tabaa
+  orcid: https://orcid.org/0000-0003-3938-3566
+  affiliation: LPRI Laboratory, Moroccan School of Engineering Sciences (EMSI), Casablanca,
+    Morocco.
+license: MIT

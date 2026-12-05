@@ -1,0 +1,45 @@
+project: LiDAR-Debias
+phase: '006'
+seed: 6060000
+deterministic: true
+dataset_root: data/raw/WorkLiDAR-201
+output_root: outputs/phase_006
+partition_source: outputs/phase_005/partition.local.json
+partition_sha256_source: outputs/phase_005/scope_lock.json
+conditions: [clean, A10, B10, C10, A25, B25, C25]
+rates: [0, 0.1, 0.25]
+packet_model: independent
+mask_seed_train: 6060101
+mask_seed_validation: 6060201
+sampling_seed: 6060301
+horizon_ms: 2000
+initial_prefix_ms: 3000
+decision_stride_ms: 1000
+point_budget: 1024
+maximum_slots: 32
+positive_reference_rule: lexicographically_first_take_per_class_per_role
+positive_reference_rates: [0.1, 0.25]
+neural_models: [pointnet, pool, gru, grud, quality, trust]
+learning_rates: [0.0003, 0.001]
+tuning_seed: 6061000
+tuning_max_epochs: 7
+final_seeds: [6061001, 6061002, 6061003]
+final_max_epochs: 14
+early_stopping_patience: 5
+optimizer: AdamW
+weight_decay: 0.0001
+gradient_clip: 10
+precision: bfloat16_if_supported
+batch_candidates: [8, 16, 32]
+throughput_probe_steps: 100
+selection: equal_mean_of_seven_validation_condition_take_equal_MacroF1
+tie_break: lower_learning_rate_then_earliest_epoch
+training_distribution: one_condition_per_anchor_per_epoch_cyclic_uniform_over_seven_unique_conditions
+training_weights: equal_classes_then_equal_takes_then_equal_anchors
+normalization_fit: all_clean_training_windows_only
+grud_embedding_mean: recompute_from_current_encoder_all_clean_training_windows_before_each_epoch
+rf_trees: 200
+rf_min_leaf_candidates: [1, 3]
+diagnostic_trees: 100
+forbidden_roles: [calibration, test, purged]
+stop_after_phase: '006'

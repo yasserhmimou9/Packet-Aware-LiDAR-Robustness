@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "figure_pixels_identical": {
+    "F1_pipeline.png": true,
+    "F2_abc_mechanisms.png": true,
+    "F3_primary_endpoint.png": true,
+    "F4_loss_patterns.png": true,
+    "F5_model_comparison.png": true,
+    "F6_geometry_availability.png": true,
+    "F7_reliability_transfer.png": true
+  },
+  "publication_tables_verified": [
+    "T1_dataset_partition.csv",
+    "T2_protocol.csv",
+    "T3_model_specifications.csv",
+    "T4_compact_results.csv",
+    "T4_primary_secondary.csv",
+    "T5_calibration_transfer.csv",
+    "T5_frozen_thresholds.csv"
+  ],
+  "non_root_dependency_records_identical": 101
+}

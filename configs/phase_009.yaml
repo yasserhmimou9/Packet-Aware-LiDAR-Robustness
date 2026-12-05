@@ -1,0 +1,33 @@
+phase: 009
+conditions:
+  clean_unique: true
+  arms:
+  - A
+  - B
+  - C
+  mechanisms:
+  - independent
+  - burst
+  rates:
+  - 0.1
+  - 0.25
+  - 0.5
+  seed_domains:
+  - 8090101
+  - 8090102
+  - 8090103
+  - 8090104
+  - 8090105
+horizon_ms: 2000
+stride_ms: 1000
+prefix_ms: 3000
+point_budget: 1024
+max_slots: 32
+sampling_seed: 6060301
+primary: P1 A-C burst32 rate0.5; take-equal confusion then mean15pairs
+positive_reference_policy: lexicographic first test take per class; all mechanism/rate
+  combinations; seed8090101
+fallback: uniform logits log(0.25),argmax class0; selective abstain if unavailable
+frozen_phase008_composite: bbe9794841ff54661d29623e9590e5f1afe244706b531415b33b7a2fca3bee06
+no_refitting: true
+stop_after: 009

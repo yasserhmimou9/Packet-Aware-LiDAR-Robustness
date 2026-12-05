@@ -1,0 +1,37 @@
+project: LiDAR-Debias
+phase: '003a'
+seed: 20261130
+deterministic: true
+dataset_root: data/raw/WorkLiDAR-201
+output_root: outputs/phase_003a
+report_root: reports/phase_003a
+scratch_root: outputs/phase_003a/scratch
+audited_take_inventory: outputs/phase_001/tables/take_inventory.csv
+audited_frame_inventory: outputs/phase_001/tables/frame_inventory.csv
+maximum_takes: 6
+required_activities: [standing, walking, sitting, lying]
+selection_duration_field: duration_session_s
+selection_tie_break: original_relative_path_lexicographic
+source_commit: 4a098f4474320f103f14cdc08a13ac69ea20862f
+source_release: 1.0.0
+reference_source_cache: outputs/phase_002b/sources/acquisition/WorkLiDAR-201 Collection
+backend: first_party_preparation_prototype_not_reference_validated
+coordinate_rounding_m: 0.001
+export_tolerance_ms: 5
+maximum_alignment_states: 100000
+clock_offset_ns: 0
+clock_semantics_verified: false
+governance:
+  author_authorization: OBTAINED_REPORTED_BY_PROJECT_LEADER
+  consent_conditions_established: false
+  institutional_conditions_established: false
+  software_use_conditions_established: false
+  reviewed_source_and_dependencies: true
+  isolated_local_execution_prepared: true
+  no_external_transmission: true
+  supporting_evidence: []
+no_training: true
+no_corruption_generation: true
+no_partition_freezing: true
+no_full_dataset_reconstruction: true
+no_phase_003b: true

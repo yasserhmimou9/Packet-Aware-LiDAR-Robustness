@@ -1,0 +1,6 @@
+role,takes,standing,walking,sitting,lying,nominal_blocks,source,independence
+train,72,17,20,17,18,10,reports/phase_004/PARTITION_FEASIBILITY.md; frozen partition hash,Nominal blocks not independently verified sessions
+validation,31,8,7,8,8,4,reports/phase_004/PARTITION_FEASIBILITY.md; frozen partition hash,Nominal blocks not independently verified sessions
+calibration,33,8,8,8,9,4,reports/phase_004/PARTITION_FEASIBILITY.md; frozen partition hash,Nominal blocks not independently verified sessions
+test,32,8,8,8,8,4,reports/phase_004/PARTITION_FEASIBILITY.md; frozen partition hash,Nominal blocks not independently verified sessions
+purged,33,9,7,9,8,20,reports/phase_004/PARTITION_FEASIBILITY.md; frozen partition hash,Nominal blocks not independently verified sessions

@@ -1,0 +1,24 @@
+name: synthetic-and-aggregate-validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  cpu-validation:
+    runs-on: ubuntu-latest
+    env:
+      CUDA_VISIBLE_DEVICES: '-1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.11.7
+      - run: uv sync --frozen --extra dev
+      - run: uv run --frozen python -m release_tools.smoke
+      - run: uv run --frozen python -m release_tools.verify_results
+      - run: uv run --frozen pytest -q
+      - run: uv run --frozen ruff check src scripts tests
+      - run: uv run --frozen ruff format --check src/release_tools scripts/reproduce.py scripts/install_reference.py tests/conftest.py tests/test_release.py
+# Prepared only; no remote CI execution occurred. No data/decoder download or publishing job.

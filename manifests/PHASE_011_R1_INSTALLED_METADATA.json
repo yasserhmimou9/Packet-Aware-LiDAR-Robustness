@@ -1,0 +1,28 @@
+{
+  "project": {
+    "name": "packet-aware-lidar-robustness",
+    "version": "1.0.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_files": [
+      {
+        "path": "packet_aware_lidar_robustness-1.0.0.dist-info/licenses/LICENCE_SCOPE.md",
+        "sha256": "fc659c091ae1b2cceef142528a6b872198529bba803ccf4ec19dbc6ae4d16aa5"
+      },
+      {
+        "path": "packet_aware_lidar_robustness-1.0.0.dist-info/licenses/LICENCE_TEXT_PROVENANCE.json",
+        "sha256": "eaadb730b8f9c18d3d9a4b893d8034796c1f6b3c55a2a8e9120490697c4f1cb2"
+      },
+      {
+        "path": "packet_aware_lidar_robustness-1.0.0.dist-info/licenses/LICENSE",
+        "sha256": "79fd7f802ae2b061f83725aa1a8907806fdb507bf0430af48e567c21280184e1"
+      },
+      {
+        "path": "packet_aware_lidar_robustness-1.0.0.dist-info/licenses/LICENSE_STATUS.md",
+        "sha256": "40ab55e10da59cf6d02c6ee5cd5676fcbc1a95d69f619fcca81b84a0446342b0"
+      }
+    ]
+  },
+  "external_dependency_terms_unchanged": true,
+  "no_wheels_or_third_party_code_vendored": true
+}

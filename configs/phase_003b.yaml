@@ -1,0 +1,26 @@
+project: LiDAR-Debias
+phase: '003b'
+seed: 20261130
+deterministic: true
+dataset_root: data/raw/WorkLiDAR-201
+output_root: outputs/phase_003b
+report_root: reports/phase_003b
+selected_manifest: outputs/phase_003a_r1/selected_take_manifest.json
+rates: [0.10, 0.25, 0.50]
+seeds: [20261130, 20261131, 20261132, 20261133, 20261134]
+loss_models: [independent, burst]
+burst_length_msop_packets: 32
+independent_rule: independent Bernoulli draws at target probability; realized loss reported
+burst_rule: random permutation of nonoverlapping consecutive 32-MSOP blocks; delete whole blocks until nearest target budget; final partial block allowed only at stream EOF
+point_sampler: uniform without replacement,exact Arm-B retained count per clean scan
+zero_loss_controls_per_take: 1
+experimental_unit: recording_take
+boundary_rule: exclude first clean segment and EOF tail from primary geometry; retain all in accounting; no corrupted exclusions
+geometry_voxel_sizes_m: [0.10, 0.25]
+azimuth_bin_degrees: [1, 2]
+nearest_neighbor_query_count: 128
+nearest_neighbor_query_rule: evenly spaced clean row indices,fixed before masking; directional sample estimate,not full-cloud Hausdorff
+meaningful_effect_threshold: null
+equivalence_margin: null
+no_model_training: true
+no_phase_004: true

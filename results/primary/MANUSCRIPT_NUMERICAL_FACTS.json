@@ -1,0 +1,639 @@
+{
+  "primary_A": {
+    "value": 0.9939708380371256,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "A",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_B": {
+    "value": 0.38238753438877565,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "B",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_C": {
+    "value": 0.6713017167884835,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "C",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_A_minus_C": {
+    "value": 0.3226691212486423,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "A_minus_C",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_minimum": {
+    "value": 0.264605572596319,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "minimum",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_maximum": {
+    "value": 0.42855724697946485,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "maximum",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_positive_pairs": {
+    "value": 15,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "positive_pairs",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_pairs": {
+    "value": 15,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "pairs",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "primary_C_minus_B": {
+    "value": 0.2889141823997076,
+    "source_artifact": "PRIMARY_RECOMPUTED_PAIRS.csv",
+    "selector": "all15pairs",
+    "column_or_operation": "C_minus_B",
+    "qualification": "Descriptive equal-pair means/range; no independent population replications"
+  },
+  "partition_train_takes": {
+    "value": 72,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "takes",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_train_standing": {
+    "value": 17,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "standing",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_train_walking": {
+    "value": 20,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "walking",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_train_sitting": {
+    "value": 17,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "sitting",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_train_lying": {
+    "value": 18,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "lying",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_train_nominal_blocks": {
+    "value": 10,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=train",
+    "column_or_operation": "nominal_blocks",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_takes": {
+    "value": 31,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "takes",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_standing": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "standing",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_walking": {
+    "value": 7,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "walking",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_sitting": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "sitting",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_lying": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "lying",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_validation_nominal_blocks": {
+    "value": 4,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=validation",
+    "column_or_operation": "nominal_blocks",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_takes": {
+    "value": 33,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "takes",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_standing": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "standing",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_walking": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "walking",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_sitting": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "sitting",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_lying": {
+    "value": 9,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "lying",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_calibration_nominal_blocks": {
+    "value": 4,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=calibration",
+    "column_or_operation": "nominal_blocks",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_takes": {
+    "value": 32,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "takes",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_standing": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "standing",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_walking": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "walking",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_sitting": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "sitting",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_lying": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "lying",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_test_nominal_blocks": {
+    "value": 4,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=test",
+    "column_or_operation": "nominal_blocks",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_takes": {
+    "value": 33,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "takes",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_standing": {
+    "value": 9,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "standing",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_walking": {
+    "value": 7,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "walking",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_sitting": {
+    "value": 9,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "sitting",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_lying": {
+    "value": 8,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "lying",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "partition_purged_nominal_blocks": {
+    "value": 20,
+    "source_artifact": "tables/T1_dataset_partition.csv",
+    "selector": "role=purged",
+    "column_or_operation": "nominal_blocks",
+    "qualification": "Frozen metadata only; nominal blocks not independently verified sessions"
+  },
+  "execution_takes": {
+    "value": 32,
+    "source_artifact": "outputs/phase_009/revision_001/execution_complete.json",
+    "selector": "accepted R1 matrix",
+    "column_or_operation": "takes",
+    "qualification": "Internal audit; no observations opened in Phase010"
+  },
+  "execution_cases": {
+    "value": 2912,
+    "source_artifact": "outputs/phase_009/revision_001/execution_complete.json",
+    "selector": "accepted R1 matrix",
+    "column_or_operation": "cases",
+    "qualification": "Internal audit; no observations opened in Phase010"
+  },
+  "execution_model_instances": {
+    "value": 25,
+    "source_artifact": "outputs/phase_009/revision_001/execution_complete.json",
+    "selector": "accepted R1 matrix",
+    "column_or_operation": "model_instances",
+    "qualification": "Internal audit; no observations opened in Phase010"
+  },
+  "execution_evaluations": {
+    "value": 72800,
+    "source_artifact": "outputs/phase_009/revision_001/execution_complete.json",
+    "selector": "accepted R1 matrix",
+    "column_or_operation": "evaluations",
+    "qualification": "Internal audit; no observations opened in Phase010"
+  },
+  "reference_checks": {
+    "value": 56,
+    "source_artifact": "reports/phase_009/RUN_PROVENANCE.json",
+    "selector": "top level",
+    "column_or_operation": "checks",
+    "qualification": "Direct reference subset; not a physical sensor certificate"
+  },
+  "reference_reference_points": {
+    "value": 413941381,
+    "source_artifact": "reports/phase_009/RUN_PROVENANCE.json",
+    "selector": "top level",
+    "column_or_operation": "reference_points",
+    "qualification": "Direct reference subset; not a physical sensor certificate"
+  },
+  "resource_take_wall_seconds_sum": {
+    "value": 5936.0240456999745,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "take_wall_seconds_sum",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_replay_condition_seconds_sum": {
+    "value": 542.6229767974,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "replay_condition_seconds_sum",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_preprocessing_seconds_sum": {
+    "value": 2352.0251283899415,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "preprocessing_seconds_sum",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_inference_seconds_sum": {
+    "value": 2177.5873351007467,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "inference_seconds_sum",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_metric_seconds": {
+    "value": 38.34249930002261,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "metric_seconds",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_independent_metric_verification_seconds": {
+    "value": 59.553393200039864,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "independent_metric_verification_seconds",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_gpu_allocated_peak": {
+    "value": 2608620032,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "gpu_allocated_peak",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_gpu_reserved_peak": {
+    "value": 3456106496,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "gpu_reserved_peak",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_prediction_disk_bytes": {
+    "value": 153596359,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "prediction_disk_bytes",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_free_disk_bytes": {
+    "value": 264961695744,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "free_disk_bytes",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_failed_or_incomplete_cases": {
+    "value": 0,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "failed_or_incomplete_cases",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_accepted_execution_revision": {
+    "value": 1,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "accepted_execution_revision",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_independent_pipeline_audit_seconds": {
+    "value": 759.0028727998724,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "independent_pipeline_audit_seconds",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "resource_cpu_peak_independent_audit_bytes": {
+    "value": 1826463744,
+    "source_artifact": "reports/phase_009/RESOURCE_USAGE.json",
+    "selector": "top level",
+    "column_or_operation": "cpu_peak_independent_audit_bytes",
+    "qualification": "Measured historical execution scope; see resource provenance, not a universal requirement"
+  },
+  "diagnostic_background_proxy_only": {
+    "value": 0.7999136074550509,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,background_proxy_only,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "diagnostic_background_proxy_removed": {
+    "value": 0.1773971411038941,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,background_proxy_removed,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "diagnostic_centered_shift_x_plus_0.5m": {
+    "value": 0.6641809999648726,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,centered_shift_x_plus_0.5m,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "diagnostic_centered_shift_y_plus_0.5m": {
+    "value": 0.6303354699218827,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,centered_shift_y_plus_0.5m,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "diagnostic_original": {
+    "value": 0.8342182848774163,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,original,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "diagnostic_random_matched_removed": {
+    "value": 0.1862499820945897,
+    "source_artifact": "VALIDITY_EVIDENCE.csv",
+    "selector": "selected_P1,random_matched_removed,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Post-selection validation intervention; not physical translation or verified human segmentation"
+  },
+  "P1_clean_clean": {
+    "value": 0.9962787977326566,
+    "source_artifact": "reports/phase_009/CONDITION_COMPARISON.csv",
+    "selector": "P1,clean,0,clean",
+    "column_or_operation": "macro_f1",
+    "qualification": "Take-equal pooled confusion then equal seed means"
+  },
+  "P1_independent_A": {
+    "value": 0.9947158439486318,
+    "source_artifact": "reports/phase_009/CONDITION_COMPARISON.csv",
+    "selector": "P1,independent,0.5,A",
+    "column_or_operation": "macro_f1",
+    "qualification": "Take-equal pooled confusion then equal seed means"
+  },
+  "P1_independent_B": {
+    "value": 0.956023301743334,
+    "source_artifact": "reports/phase_009/CONDITION_COMPARISON.csv",
+    "selector": "P1,independent,0.5,B",
+    "column_or_operation": "macro_f1",
+    "qualification": "Take-equal pooled confusion then equal seed means"
+  },
+  "P1_independent_C": {
+    "value": 0.9470663553174382,
+    "source_artifact": "reports/phase_009/CONDITION_COMPARISON.csv",
+    "selector": "P1,independent,0.5,C",
+    "column_or_operation": "macro_f1",
+    "qualification": "Take-equal pooled confusion then equal seed means"
+  },
+  "A_mean_causal_window_point_retention_vs_clean": {
+    "value": 0.4998090495053851,
+    "source_artifact": "reports/phase_009/REALIZED_LOSS_BUDGETS.csv",
+    "selector": "burst,rate0.5,armA; equal mean across5 masks",
+    "column_or_operation": "mean_causal_window_point_retention_vs_clean",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "B_mean_causal_window_point_retention_vs_clean": {
+    "value": 0.4998090495053851,
+    "source_artifact": "reports/phase_009/REALIZED_LOSS_BUDGETS.csv",
+    "selector": "burst,rate0.5,armB; equal mean across5 masks",
+    "column_or_operation": "mean_causal_window_point_retention_vs_clean",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "C_mean_causal_window_point_retention_vs_clean": {
+    "value": 0.7261048552945513,
+    "source_artifact": "reports/phase_009/REALIZED_LOSS_BUDGETS.csv",
+    "selector": "burst,rate0.5,armC; equal mean across5 masks",
+    "column_or_operation": "mean_causal_window_point_retention_vs_clean",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "A_mean_available_observations": {
+    "value": 8.84419642857143,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armA; equal mean across5 masks",
+    "column_or_operation": "mean_available_observations",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "A_mean_maximum_export_gap_ms": {
+    "value": 208.25,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armA; equal mean across5 masks",
+    "column_or_operation": "mean_maximum_export_gap_ms",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "B_mean_available_observations": {
+    "value": 8.84419642857143,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armB; equal mean across5 masks",
+    "column_or_operation": "mean_available_observations",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "B_mean_maximum_export_gap_ms": {
+    "value": 208.25,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armB; equal mean across5 masks",
+    "column_or_operation": "mean_maximum_export_gap_ms",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "C_mean_available_observations": {
+    "value": 6.6515625,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armC; equal mean across5 masks",
+    "column_or_operation": "mean_available_observations",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "C_mean_maximum_export_gap_ms": {
+    "value": 499.2513392857143,
+    "source_artifact": "reports/phase_009/TEMPORAL_AVAILABILITY.csv",
+    "selector": "burst,rate0.5,armC; equal mean across5 masks",
+    "column_or_operation": "mean_maximum_export_gap_ms",
+    "qualification": "Window-repeated operational observations; not unique physical measurements"
+  },
+  "MSP_target50_coverage": {
+    "value": 0.0924107142857142,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.5",
+    "column_or_operation": "coverage",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "MSP_target50_risk": {
+    "value": 0.038398307748943,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.5",
+    "column_or_operation": "risk",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "MSP_target70_coverage": {
+    "value": 0.2412946428571427,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.7",
+    "column_or_operation": "coverage",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "MSP_target70_risk": {
+    "value": 0.0598045357462061,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.7",
+    "column_or_operation": "risk",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "MSP_target90_coverage": {
+    "value": 0.5799851190476188,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.9",
+    "column_or_operation": "coverage",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "MSP_target90_risk": {
+    "value": 0.1927528591078172,
+    "source_artifact": "reports/phase_009/SELECTIVE_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,msp,target0.9",
+    "column_or_operation": "risk",
+    "qualification": "Frozen operational threshold; mean15pairs; all15 risk denominators defined"
+  },
+  "raw_nll": {
+    "value": 1.2010765652978512,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,raw",
+    "column_or_operation": "nll",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "raw_brier": {
+    "value": 0.5216234123311758,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,raw",
+    "column_or_operation": "brier",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "raw_ece": {
+    "value": 0.2086074533144981,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,raw",
+    "column_or_operation": "ece",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "temperature_nll": {
+    "value": 1.0842524424964497,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,temperature",
+    "column_or_operation": "nll",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "temperature_brier": {
+    "value": 0.5040544078755843,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,temperature",
+    "column_or_operation": "brier",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "temperature_ece": {
+    "value": 0.1769837078742413,
+    "source_artifact": "reports/phase_009/CALIBRATION_TRANSFER_AGGREGATES.csv",
+    "selector": "P1,burst,0.5,C,temperature",
+    "column_or_operation": "ece",
+    "qualification": "Final test; frozen Phase008 temperature; ECE15bins"
+  },
+  "P1_clean_validation": {
+    "value": 0.8342182848774166,
+    "source_artifact": "reports/phase_007/CONDITION_COMPARISON.csv",
+    "selector": "P1,clean,all3seeds",
+    "column_or_operation": "mean(macro_f1)",
+    "qualification": "Validation31takes; role and acquisition context differ from test32; no causal attribution"
+  }
+}

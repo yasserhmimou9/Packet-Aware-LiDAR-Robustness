@@ -1,0 +1,53 @@
+{
+  "type": "AGGREGATE_COUNTS_AND_PRIVATE_MANIFEST_COMMITMENT",
+  "exact_private_manifest_sha256": "b6c92179d58d22a7e221381fe968ecc70a92566497de95a77470121c2503a71c",
+  "roles": [
+    {
+      "role": "train",
+      "takes": 72,
+      "standing": 17,
+      "walking": 20,
+      "sitting": 17,
+      "lying": 18,
+      "nominal_blocks": 10
+    },
+    {
+      "role": "validation",
+      "takes": 31,
+      "standing": 8,
+      "walking": 7,
+      "sitting": 8,
+      "lying": 8,
+      "nominal_blocks": 4
+    },
+    {
+      "role": "calibration",
+      "takes": 33,
+      "standing": 8,
+      "walking": 8,
+      "sitting": 8,
+      "lying": 9,
+      "nominal_blocks": 4
+    },
+    {
+      "role": "test",
+      "takes": 32,
+      "standing": 8,
+      "walking": 8,
+      "sitting": 8,
+      "lying": 8,
+      "nominal_blocks": 4
+    },
+    {
+      "role": "purged",
+      "takes": 33,
+      "standing": 9,
+      "walking": 7,
+      "sitting": 9,
+      "lying": 8,
+      "nominal_blocks": 20
+    }
+  ],
+  "withheld": "Exact take-to-role assignments link original recordings; require separately supplied approved private manifest for Level3. This summary cannot reconstruct the assignments.",
+  "embargo": "one-take boundaries; nominal within-run blocks, not independently verified sessions"
+}

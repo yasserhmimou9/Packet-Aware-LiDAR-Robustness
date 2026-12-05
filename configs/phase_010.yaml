@@ -1,0 +1,17 @@
+phase: '010'
+scope: existing_evidence_consolidation_only
+accepted_phase009_archive_sha256: c8f13b0bd848db7e9b0d97c0cb74c7684abf384872c4d83da71311cfa264cd21
+accepted_results: reports/phase_009
+accepted_execution: outputs/phase_009/revision_001
+primary:
+  model: P1
+  mechanism: burst
+  burst_block_msop: 32
+  target_loss: 0.5
+  horizon_ms: 2000
+  aggregation: take-equal pooled confusion then equal mean of 15 paired contrasts
+  contrast: A_minus_C
+no_new_experiments: true
+no_purged_observation_access: true
+no_public_release: true
+stop_after: '010'

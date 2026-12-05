@@ -1,0 +1,34 @@
+phase: 007
+conditions: [clean, A10, B10, C10, A25, B25, C25]
+seeds: [6061001, 6061002, 6061003]
+candidates: [P0, P1, P2, P3, P4, P5, GRUD]
+learning_rates: [0.0003, 0.001]
+stage_a:
+  max_epochs: 42
+  min_epochs: 14
+  patience: 10
+  train_batch: 64
+  eval_batch: 128
+  weight_decay: 0.0001
+  gradient_clip: 10
+  fresh_identical_head: true
+  backbone: frozen_eval
+stage_b:
+  max_epochs: 21
+  min_epochs: 7
+  patience: 7
+  learning_rate: 0.0001
+  physical_batch: 16
+  accumulation: 2
+  backbone_bn_running_statistics: frozen
+selection:
+  primary: equal_mean_seven_condition_take_equal_macro_f1
+  lr: three_seed_mean_best_checkpoint
+  evidence_candidates: [P2, P3, P5]
+  conventional_candidates: [P0, P1, P4, GRUD]
+  stage_b_trigger: positive_primary_difference_in_each_paired_seed_and_nonnegative_mean_native_C_difference
+  practical_margin: null
+  significance_claim: false
+secondary:
+  v1: inference_only_remove_decay_age_both
+  shortcuts: development_only_bounded

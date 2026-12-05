@@ -1,0 +1,15 @@
+item,value,source
+phase,"""009""",configs/phase_009.yaml
+conditions,"{""clean_unique"": true, ""arms"": [""A"", ""B"", ""C""], ""mechanisms"": [""independent"", ""burst""], ""rates"": [0.1, 0.25, 0.5], ""seed_domains"": [8090101, 8090102, 8090103, 8090104, 8090105]}",configs/phase_009.yaml
+horizon_ms,2000,configs/phase_009.yaml
+stride_ms,1000,configs/phase_009.yaml
+prefix_ms,3000,configs/phase_009.yaml
+point_budget,1024,configs/phase_009.yaml
+max_slots,32,configs/phase_009.yaml
+sampling_seed,6060301,configs/phase_009.yaml
+primary,"""P1 A-C burst32 rate0.5; take-equal confusion then mean15pairs""",configs/phase_009.yaml
+positive_reference_policy,"""lexicographic first test take per class; all mechanism/rate combinations; seed8090101""",configs/phase_009.yaml
+fallback,"""uniform logits log(0.25),argmax class0; selective abstain if unavailable""",configs/phase_009.yaml
+frozen_phase008_composite,"""bbe9794841ff54661d29623e9590e5f1afe244706b531415b33b7a2fca3bee06""",configs/phase_009.yaml
+no_refitting,true,configs/phase_009.yaml
+stop_after,"""009""",configs/phase_009.yaml

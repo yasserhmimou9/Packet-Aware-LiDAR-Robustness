@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packet-aware-lidar-robustness"
+version = "1.0.0"
+license = "MIT"
+description = "Reproducibility infrastructure for WorkLiDAR-201 research"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.3.3",
+  "pandas==2.3.3",
+  "scipy==1.16.2",
+  "scikit-learn==1.7.2",
+  "torch==2.5.1+cu121",
+  "matplotlib==3.10.7",
+  "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+geometry = ["open3d==0.20.0"]
+dev = ["pytest==8.4.2", "ruff==0.15.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }
+
+[tool.ruff.format]
+exclude = ["src/lidar_debias/**", "scripts/*phase_00*.py", "scripts/*phase_010.py", "scripts/build_review.py", "scripts/extract_resources.py", "scripts/verify_resources.py", "scripts/inspect_phase_002b_sources.py", "historical/**", "tests/test_*.py"]

@@ -1,0 +1,30 @@
+{
+  "primary_selective_method": "msp",
+  "secondary_selective_methods": [
+    "margin",
+    "entropy",
+    "temperature"
+  ],
+  "final_packet_seed_domains": [
+    8090101,
+    8090102,
+    8090103,
+    8090104,
+    8090105
+  ],
+  "packet_rng": "stable_seed(evaluation_domain,take), existing independent or burst32 packet_mask",
+  "point_rng": "stable_seed(6060301,evaluation_domain,test,take,rate,anchor_index)",
+  "seed_aggregation": "take-equal pooled confusion MacroF1 per paired seed; equal mean over3model seeds and5corruption seeds; unique clean averaged over model seeds only",
+  "inference_source": {
+    "src/lidar_debias/training/access.py": "b8351cf52731896832a7a8ec5f774f91af32d9804cb44731a08d0434c38d4ab5",
+    "src/lidar_debias/training/data.py": "28a68ad853f3aab8179958fcbab499325a368a7d432725f41128c0ab1f7433f6",
+    "src/lidar_debias/training/metrics.py": "0f2829b77eccd418c912ef400a4fdf840c24e3df5b9c007b91f1607b9481914f",
+    "src/lidar_debias/training/models.py": "e92be168041e83dee69a8129e15a3285377429fbbf1e7ee96a95b6b0621e6966",
+    "src/lidar_debias/training/__init__.py": "f412bcd8bdad0c21aeb0e079914b51500be19045f2eb5789a3a26fac6436fe25",
+    "src/lidar_debias/architecture_revision/backbone.py": "edbfc3c9a859a7bf622f612cae17368c8d73641b49084f715e629674eaa67a3d",
+    "src/lidar_debias/architecture_revision/diagnostics.py": "9b84f16aa226817cbb243a77faf149927df0d8c5d9e1bf8539635ef82297a592",
+    "src/lidar_debias/architecture_revision/experiment.py": "e84864996347cdadd8078c4e5bfc204c8585d0c84944fd5b810696ca1f801334",
+    "src/lidar_debias/architecture_revision/models.py": "1aff08e7493d030ceda4925241e265011b68bcf906226a75765d01a3b9ce7b7d",
+    "src/lidar_debias/architecture_revision/__init__.py": "ab87d4b451a4fcfe15390fd7b0c23045f16aff2e5794a513cd63ed885fa28fb2"
+  }
+}

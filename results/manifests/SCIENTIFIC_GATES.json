@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "takes": 32,
+    "masks": 960,
+    "cases": 2912,
+    "model_instances": 25,
+    "model_families": 9,
+    "evaluations": 72800
+  },
+  "primary": {
+    "A": 0.9939708380371256,
+    "B": 0.38238753438877565,
+    "C": 0.6713017167884835,
+    "A_minus_C": 0.3226691212486423,
+    "C_minus_B": 0.2889141823997076,
+    "A_minus_B": 0.61158330364835
+  },
+  "source_archives": {
+    "phase009": "c8f13b0bd848db7e9b0d97c0cb74c7684abf384872c4d83da71311cfa264cd21",
+    "phase010": "54576e90e21f8960de95b47b0c67098c0079801a5b660ffee857820e1b51f8e7"
+  },
+  "tolerance_absolute": 2e-12,
+  "scope": "aggregate scientific findings, context-conditional"
+}

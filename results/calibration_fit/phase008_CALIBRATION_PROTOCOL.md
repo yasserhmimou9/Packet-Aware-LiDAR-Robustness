@@ -1,0 +1,5 @@
+# Calibration protocol
+
+Frozen models,33 calibration takes,separate mask domain8080201,clean/independent10%/25%,all eligible H2s,stride1s,prefix3s anchors. Zero-loss reference every take; positive10/25 reference lexicographic first per class. Same B/C packet masks,exact A/B budgets. Temperature scalar per model/seed minimizes equal-condition then equal-take then equal-anchor NLL,boundedT[.05,20]. Labels only in fitting/evaluation,never confidence inputs. Confidence MSP,top-two margin,negative entropy,temperature MSP. Shared deployment thresholds per model/seed/method across unknown conditions. Sort weighted scores descending; include complete tie group reaching target50/70/90%; empty windows always abstain. Report achieved coverage including empty denominator. Fixed15 equal-width ECE bins,Brier=sum class squared errors. Calibration-fit only,no independent deployment claim. Risk-coverage uses complete tied groups,not oracle label ordering; AURC integrates from0 through attainable maximum via right-step risk. PartialAURC uses shared[0,min attainable coverage] for compared methods,reported unnormalized.
+
+Frozen UTC: 2026-12-02T13:12:57.451975+00:00

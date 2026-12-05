@@ -1,0 +1,7 @@
+{
+  "original_frozen_private_sha256": "487a32d7b78381895515eb5b2589592f1cd00200f331663c613c373806fe510a",
+  "released_projection_sha256": "9c8ae854fe3d09972a0ab63df9a6a42bba1499885521f209c47fa70fb3d5e7b2",
+  "exact_numerical_parameters": true,
+  "omitted_field": "fit_take_indexes",
+  "scope": "Numerical parameters unchanged; per-take provenance withheld; released projection is not the complete private file required by original hash gates"
+}

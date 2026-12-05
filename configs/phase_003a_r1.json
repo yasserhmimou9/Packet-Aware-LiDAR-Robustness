@@ -1,0 +1,13 @@
+{
+  "phase": "003a_r1",
+  "seed": 20261130,
+  "maximum_takes": 6,
+  "authorization_provenance": "CONFIRMED_BY_PROJECT_LEADER",
+  "dataset_processing": true,
+  "applicable_consent_conditions_confirmed": true,
+  "no_outstanding_institutional_conditions_confirmed": true,
+  "reference_decoder_internal_use": true,
+  "network_modules_loaded": false,
+  "selection_rule": "first standing,walking,sitting,lying;shortest duration tie lexpath;last overall;deduplicate without replacement",
+  "source_commit": "4a098f4474320f103f14cdc08a13ac69ea20862f"
+}

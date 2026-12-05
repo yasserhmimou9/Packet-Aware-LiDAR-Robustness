@@ -1,0 +1,2 @@
+model,mechanism,rate,horizon_ms,paired_seeds,delta_A_minus_C,minimum,maximum,seed_sd_descriptive,positive_pairs,negative_pairs
+P1,burst32,0.5,2000,15,0.3226691212486423,0.2646055725963191,0.42855724697946485,0.06267393161254169,15,0

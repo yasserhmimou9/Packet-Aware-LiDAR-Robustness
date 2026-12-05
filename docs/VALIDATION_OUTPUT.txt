@@ -1,0 +1,114 @@
+$ python -c import importlib.metadata as m,lidar_debias,release_tools,sys;assert 'phase_011_r1' in sys.prefix;assert 'phase_011_r1' in lidar_debias.__file__;assert m.metadata('packet-aware-lidar-robustness')['License-Expression']=='MIT';print('Isolated R1 installed metadata and imports verified')
+Isolated R1 installed metadata and imports verified
+
+
+$ python -m release_tools.smoke
+{"passed": true, "synthetic_only": true, "device": "cpu", "checks": ["deterministic independent/burst32 masks", "DIFOP preservation", "zero-loss consistency", "A/B count matching", "B/C identical mask", "retained XYZI", "native segmentation", "causal clipping", "empty uniform fallback", "selective abstention"], "not_scientific_results": true, "synthetic_segments": 96}
+
+
+$ python -m release_tools.verify_results --output generated/r1_verification
+{"passed": true, "primary": {"A": 0.9939708380371256, "B": 0.38238753438877565, "C": 0.6713017167884835, "A_minus_C": 0.3226691212486423, "A_minus_B": 0.6115833036483499, "C_minus_B": 0.2889141823997076}, "positive_pairs": 15, "counts": {"takes": 32, "masks": 960, "cases": 2912, "model_instances": 25, "model_families": 9, "evaluations": 72800}, "verified_hashes": 88, "tolerance_absolute": 2e-12, "scope": "archived take-equal aggregate confusion; descriptive seed pairs, not people"}
+
+
+$ python scripts/install_reference.py --decoder <PROJECT_ROOT>\outputs\phase_002b\sources\acquisition\WorkLiDAR-201 Collection\src\decoder.js --workspace <PROJECT_ROOT>\outputs\phase_011_r1\validation_workspace
+Pinned external decoder installed locally; no participant data or runtime npm packages.
+
+
+$ python -m pytest -q
+........................................................................ [ 29%]
+........................................................................ [ 59%]
+.........................................................s.............. [ 89%]
+.........................                                                [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_reproducibility.py:84: CUDA unavailable
+240 passed, 1 skipped in 21.31s
+
+
+$ python -m ruff check --no-respect-gitignore src scripts tests
+All checks passed!
+
+
+$ python -m ruff format --isolated --no-respect-gitignore --line-length 100 --check src/release_tools scripts/reproduce.py scripts/install_reference.py scripts/check_release.py tests/conftest.py tests/test_release.py
+9 files already formatted
+
+
+$ python -c from pathlib import Path;import json,yaml,jsonschema;s=json.loads(Path('<PROJECT_ROOT>\\outputs\\phase_011\\cff_schema_1.2.0.json').read_text(encoding='utf-8'));a=yaml.safe_load(Path('CITATION.cff').read_text(encoding='utf-8'));b=yaml.safe_load(Path('results/CITATION.cff').read_text(encoding='utf-8'));jsonschema.validate(a,s);jsonschema.validate(b,s);assert a['license']=='MIT';assert b['license']=='CC-BY-4.0';assert all(not set(x)&{'doi','date-released','repository-code','url'} for x in [a,b]);print('Official CFF schema, licence identifiers and absent invented publication metadata verified')
+Official CFF schema, licence identifiers and absent invented publication metadata verified
+
+
+$ python scripts/reproduce.py --plan
+{
+  "stages": {
+    "cache_development": [
+      [
+        "scripts/cache_phase_006.py"
+      ]
+    ],
+    "train_baselines": [
+      [
+        "scripts/run_phase_006.py",
+        "--stage",
+        "all"
+      ]
+    ],
+    "backbone_extract": [
+      [
+        "scripts/run_phase_007.py",
+        "extract"
+      ]
+    ],
+    "architecture_selection": [
+      [
+        "scripts/run_phase_007.py",
+        "train"
+      ],
+      [
+        "scripts/analyze_phase_007.py"
+      ]
+    ],
+    "calibration_cache": [
+      [
+        "scripts/cache_phase_008.py"
+      ]
+    ],
+    "calibration": [
+      [
+        "scripts/run_phase_008.py"
+      ]
+    ],
+    "final_benchmark": [
+      [
+        "scripts/run_phase_009.py"
+      ],
+      [
+        "scripts/audit_phase_009.py"
+      ],
+      [
+        "scripts/analyze_phase_009.py"
+      ],
+      [
+        "scripts/verify_metrics_phase_009.py"
+      ]
+    ]
+  },
+  "restricted_prerequisites": [
+    "outputs/phase_005/partition.local.json",
+    "outputs/phase_005/scope_lock.json",
+    "outputs/phase_003a_r1/selected_take_manifest.json",
+    "outputs/phase_006/normalizer.local.json",
+    "reports/phase_008/FROZEN_MODEL_MANIFEST.json",
+    "reports/phase_008/FINAL_BENCHMARK_LOCK.json",
+    "outputs/phase_009/revision_001/execution_manifest.json",
+    "outputs/phase_002b/sources/acquisition/WorkLiDAR-201 Collection/src/decoder.js"
+  ],
+  "status": "DOCUMENTED_NOT_EXECUTED_DURING_PHASE011",
+  "note": "Not a raw-to-results one-command claim. Supply private approved gates, metadata and stage-specific resources; never overwrite historical outputs."
+}
+
+
+$ python scripts/check_release.py --root <PROJECT_ROOT>\release\phase_011_r1\Packet-Aware-LiDAR-Robustness
+{"passed": true, "files": 312, "hashes": 311, "findings": [], "scope": "File/content-pattern audit; automated scanning does not prove anonymity or legal clearance"}
+
+
+$ python scripts/check_release.py --root <PROJECT_ROOT>\release\phase_011_r1\Packet-Aware-LiDAR-Robustness-Results
+{"passed": true, "files": 89, "hashes": 88, "findings": [], "scope": "File/content-pattern audit; automated scanning does not prove anonymity or legal clearance"}

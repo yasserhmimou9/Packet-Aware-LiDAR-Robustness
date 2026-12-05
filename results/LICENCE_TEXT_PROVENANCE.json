@@ -1,0 +1,13 @@
+{
+  "mit": {
+    "source": "https://github.com/spdx/license-list-data/blob/main/text/MIT.txt",
+    "git_blob": "d817195dad53ec992418c28ffca5fbd1cd86502a",
+    "official_text_sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+    "template_substitution": "2026 and project-leader-supplied holders only"
+  },
+  "cc": {
+    "source": "https://github.com/creativecommons/cc-legal-tools-data/blob/main/docs/licenses/by/4.0/legalcode.txt",
+    "git_blob": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+    "official_text_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  }
+}
