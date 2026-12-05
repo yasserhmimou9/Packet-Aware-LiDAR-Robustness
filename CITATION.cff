@@ -1,8 +1,7 @@
 cff-version: 1.2.0
-message: Unpublished v1.0.0 release package. Original first-party software is MIT;
+message: Please cite this v1.0.0 scientific software package. Original first-party software is MIT;
   approved original aggregate results and first-party scientific figures are CC BY
-  4.0. See LICENCE_SCOPE.md for exclusions. No new DOI, public URL or release date
-  assigned.
+  4.0. See LICENCE_SCOPE.md for exclusions. Public repository https://github.com/yasserhmimou9/Packet-Aware-LiDAR-Robustness
 type: software
 title: Random point deletion can overestimate robustness to burst packet loss in LiDAR-based
   human activity recognition

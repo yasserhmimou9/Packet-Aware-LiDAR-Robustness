@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.0 - GitHub distribution preparation
+
+- Public GitHub repository established.
+- Large results CSV distributed through Git LFS.
+- Original scientific file checksums preserved.
+- Remote CPU validation: 235 passed, 6 skipped.
+- No scientific algorithms or experimental results changed.
+
 ## Proposed v1.0.0 - unpublished, Phase011-R1 packaging
 
 Apply MIT to original first-party software and CC BY4.0 to approved original aggregate

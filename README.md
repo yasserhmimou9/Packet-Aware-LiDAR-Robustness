@@ -2,9 +2,8 @@
 
 **Random point deletion can overestimate robustness to burst packet loss in LiDAR-based human activity recognition**
 
-Local software release candidate, proposed **v1.0.0**. Target journal: Scientific Reports
-(Nature Portfolio). The manuscript is not described as accepted or published. Nothing
-has been uploaded; no public repository, article/software DOI or release date is assigned.
+Scientific software package, version **v1.0.0**. Target journal: Scientific Reports
+(Nature Portfolio). The manuscript is not described as accepted or published. The software is publicly accessible at https://github.com/yasserhmimou9/Packet-Aware-LiDAR-Robustness.
 
 Random point deletion may not reproduce the structured geometry, scan membership and
 availability effects of removing LiDAR packets. This project contributes a controlled
@@ -40,7 +39,7 @@ pinned Torch CUDA wheel can execute these CPU checks; hide GPUs with CUDA_VISIBL
 Installation is not automatically lightweight in download size. Optional reference tests
 are explicitly skipped without the externally obtained pinned decoder; see [setup](docs/DATASET_SETUP.md).
 The tested isolated validation and exact installed versions are documented in docs/VALIDATION.md
-and manifests/ENVIRONMENT.json. CI workflow is prepared, not remotely executed.
+and manifests/ENVIRONMENT.json. The GitHub Actions CPU validation completed successfully (235 passed, 6 skipped).
 
 ## Reproduction and contents
 
@@ -83,10 +82,9 @@ aggregate results and first-party scientific figures, including results/ and fig
 are licensed under CC BY4.0 (LICENSES/CC-BY-4.0.txt and results/LICENSE).
 See LICENCE_SCOPE.md; these grants do not cover third-party code, recordings,
 restricted derivatives, trained checkpoints or withheld historical metadata/manifests.
-Rightsholder approval is CONFIRMED_BY_PROJECT_LEADER. No public URL, DOI, publication
-date or manuscript acceptance is claimed. This packaging task performed no upload.
+Rightsholder approval is CONFIRMED_BY_PROJECT_LEADER. The public repository is https://github.com/yasserhmimou9/Packet-Aware-LiDAR-Robustness. No article acceptance or DOI is claimed.
 
 Three levels remain distinct:Level1 synthetic CPU,Level2 archived aggregate verification,
 Level3 full experimental reproduction requiring restricted exact resources and separate
-authorization. The public candidate alone cannot reproduce the full original benchmark.
+authorization. The public software package alone cannot reproduce the full original benchmark.
 CONTROLLED_ACCESS.md lists resource-specific restrictions and a request procedure.
